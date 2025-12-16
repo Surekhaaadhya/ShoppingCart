@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ShoppingCartNew")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+94dec214eb266a4b034f42039e8fe1764577423a")]
 [assembly: System.Reflection.AssemblyProductAttribute("ShoppingCartNew")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ShoppingCartNew")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
